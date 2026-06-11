@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zohec | Поиск и анализ данных</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        header {
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid #2a2a2a;
+            position: sticky;
+            top: 0;
+            background-color: #121212;
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .nav-links {
+            display: flex;            gap: 1.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.9rem;
+            color: #a0a0a0;
+        }
+
+        .nav-links a:hover {
+            color: #ffffff;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .hero {
+            padding: 4rem 0;
+            text-align: left;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            color: #ffffff;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #a0a0a0;
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #121212;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .btn:hover {
+            background-color: #d4d4d4;        }
+
+        section {
+            padding: 3rem 0;
+            border-top: 1px solid #2a2a2a;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: #ffffff;
+            margin-bottom: 1.5rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #2a2a2a;
+        }
+
+        .card h3 {
+            color: #ffffff;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .card p {
+            color: #a0a0a0;
+            font-size: 0.95rem;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-width: 400px;
+        }
+
+        .contact-link {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            background-color: #1a1a1a;
+            border: 1px solid #2a2a2a;            border-radius: 6px;
+            color: #e0e0e0;
+            font-size: 0.95rem;
+        }
+
+        .contact-link:hover {
+            border-color: #ffffff;
+            color: #ffffff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #666666;
+            font-size: 0.85rem;
+            border-top: 1px solid #2a2a2a;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+            .nav-links { display: none; }
+            nav { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="logo">zohec</a>
+            <ul class="nav-links">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero" id="home">
+            <h1>Привет, я Zohec.</h1>
+            <p>Занимаюсь поиском и анализом информации. Помогаю находить нужные данные о людях и компаниях быстро, точно и конфиденциально.</p>
+            <a href="#contact" class="btn">Написать мне</a>
+        </div>
+
+        <section id="about">
+            <h2>Чем я занимаюсь</h2>
+            <p style="color: #a0a0a0;">
+                Я работаю с открытыми источниками и базами данных. Моя задача — собрать разрозненную информацию в понятный и полезный отчет. Работаю строго в рамках закона, гарантирую конфиденциальность вашего запроса.            </p>
+        </section>
+
+        <section id="services">
+            <h2>Что я могу сделать</h2>
+            <div class="services-grid">
+                <div class="card">
+                    <h3>Поиск информации</h3>
+                    <p>Сбор данных о физических или юридических лицах по открытым источникам (соцсети, реестры, форумы).</p>
+                </div>
+                <div class="card">
+                    <h3>Проверка надежности</h3>
+                    <p>Анализ контрагентов, сотрудников или кандидатов перед сделкой или трудоустройством.</p>
+                </div>
+                <div class="card">
+                    <h3>Проверка на утечки</h3>
+                    <p>Поиск ваших личных или корпоративных данных в слитых базах и советы по их защите.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Связь</h2>
+            <p style="color: #a0a0a0; margin-bottom: 1.5rem;">
+                Напишите мне кратко: кто нужен и зачем. Я оценю задачу и скажу, смогу ли помочь.
+            </p>
+            <div class="contact-links">
+                <a href="https://t.me/zohec" target="_blank" class="contact-link">
+                    Telegram: @zohec
+                </a>
+                <a href="mailto:zohec1199@gmail.com" class="contact-link">
+                    Email: zohec1199@gmail.com
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Zohec. Только легальные методы работы.</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });        });
+    </script>
+
+</body>
+</html>
